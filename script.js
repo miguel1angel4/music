@@ -4,10 +4,11 @@ const musicConfig = {
     {
       title: "NOMBRE DE LA CANCIÓN",
       artist: "BTS",
-      audio: "assets/song.mp3",
-      // fallback common local filename
-      altAudio: "song.mp3",
-      cover: "assets/cover.jpg"
+      // primary files now expected at project root
+      audio: "song.mp3",
+      // keep old assets path as fallback if needed
+      altAudio: "assets/song.mp3",
+      cover: "cover.jpg"
     }
   ],
   message: "Sé cuánto te encanta esta canción, al igual que tú me encantas a mí <3",
@@ -16,7 +17,7 @@ const musicConfig = {
     "¿Lista? ♡"
   ],
   secretText: "Si llegaste hasta aquí, probablemente ya sabes cuánto te quiero.",
-  missingAudioNotice: "Agrega tu canción en /assets/song.mp3 o /song.mp3 💜"
+  missingAudioNotice: "Agrega tu canción en /song.mp3 y la portada en /cover.jpg 💜"
 };
 
 /* === Element references === */
